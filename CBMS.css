@@ -1,0 +1,160 @@
+.header{
+    flex-wrap: wrap;
+    display: inline-block;
+    color: white;
+    width: 100%;
+    background-color: green;
+}
+.titleheader{
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+
+}
+.c-item{
+    height: 480px;
+}
+.c-img{
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+    
+}
+.aboutusdes{
+    background-color: green;
+    color: white;
+}
+.registrationbutton{
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+.button1{
+    width: 80%;
+    height: 60px;
+    background-color: blue;
+    border-radius: 8px;
+    border-width: 2px;
+    color: white;
+    cursor: pointer;
+    border-color: blue;
+    font-size: 16px;
+    box-shadow: rgba(83,109,254,0.2) 0 2px 4px
+    rgba(83,109,254,0.15) 07px 13px -3px;
+    transition: box-shadow 0.15s transform 0.15s;
+   
+
+}
+.button1:focus{
+    outline: none;
+    box-shadow: #d6d6e7 0 0 0 1.5px inset, rgba(83, 109, 254, 0.4) 0,2px 4px
+    rgba(83, 109, 254, 0.3) 0 7px 13px -3px, #d6d6e7 0 -3px 0 inset;
+}
+.button1:hover{
+    box-shadow: rgba(83, 109, 254, 0.3) 0 4px 8px
+    rgba(83, 109, 254, 0.2) 0 7px 13px -3px, #d6d6e7 0 -3px inset;
+    transform: translateY(-2px);
+}
+.button1:active{
+    box-shadow: #d6d6e7 0 3px 7px inset;
+    transform: translateY(2px);
+}
+.heading12{
+    background-color: blue;
+    color: white;
+}
+.modal-container {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-container.open {
+  display: flex;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+}
+
+form{
+    width: 450px;
+}
+h2{
+    text-align: center;
+    margin: 20px;
+}
+.form-control{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    transform: 0.3s;
+
+}
+.form-control label{
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    color: #536dfe;
+    transition: 0.3s;
+
+}
+.form-control input{
+    outline: none;
+    border: none;
+    padding: 4px 0 0;
+    font-size: 14px;
+
+}
+.form-control:focus-within{
+    border-color: #8c7569;
+}
+.form-control:focus-within label{
+    border-color: #8c7569;
+}
+.forget{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+
+}
+.forget label,
+.terms label{
+    position: unset;
+    cursor: pointer;
+    display: flex;
+    user-select: none;
+    font-size: 14px;
+}
+.form-control-others{
+    margin: 5% auto;
+    text-align: center;
+}
+.registration{
+    position: absolute;
+    transform: translate(500px);
+}
+/* Hide both forms initially */
+.login,
+.registration {
+  display: none;
+}
+
+/* Show whichever form is active */
+.login.active,
+.registration.active {
+  display: block;
+}
